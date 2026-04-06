@@ -1,0 +1,77 @@
+:root{
+    --background: #FFF9ED;
+    --text: #042644;
+    --pink: #FFBABA;
+    --accent-pink:#FFEBEB;
+    --dark:#042644;
+    --font-header: 'Jockey One' sans-serif;
+    --font-subheader:'Freeman' sans-serif;
+    --font-text: 'Hanken Grotesk' sans-serif;
+
+}
+
+body{
+    margin: 0;
+    background-color: var(--background);
+    font-family: var(--font-subheader);
+    color: var(--text);
+}
+
+
+
+
+.navbar {
+  background-color: var(--pink); 
+  height: 81px;             
+  width: 100%;
+  
+  display: flex;
+  justify-content: space-around; 
+  align-items: center;           
+  
+  padding: 0 5%;             /* Adds breathing room on the left and right sides */
+  box-sizing: border-box;
+}
+
+/* 4. Styling the Logo Area */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo img {
+  width: 60px;               /* Adjust based on your profile image size */
+  height: 60px;
+  border-radius: 50%;        /* Makes your profile picture a circle */
+  border: 2px solid white;
+}
+
+.logo h1 {
+  font-size: 1.5rem;
+  color: #0F172A;            /* Dark navy/slate color from your design */
+  font-weight: 800;
+}
+
+
+.nav-links {
+  background-color: rgba(255, 255, 255, 0.4); /* Semi-transparent white */
+  padding: 8px 25px;
+  border-radius: 50px;
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.contact-btn {
+  background-color: #0B2447; /* Dark navy */
+  color: white;
+  padding: 10px 25px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.logo img {
+  transform: translateY(20px); /* Pushes the circle down past the pink edge */
+}
