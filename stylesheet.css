@@ -1,77 +1,360 @@
-:root{
-    --background: #FFF9ED;
-    --text: #042644;
-    --pink: #FFBABA;
-    --accent-pink:#FFEBEB;
-    --dark:#042644;
-    --font-header: 'Jockey One' sans-serif;
-    --font-subheader:'Freeman' sans-serif;
-    --font-text: 'Hanken Grotesk' sans-serif;
-
+/* 1. Global Styles & Variables */
+:root {
+  --bg-cream: #FFF9ED;
+  --bg-yellow: #F7EE8D;
+  --bg-pink: #FFBABA;
+  --text-navy: #042644;
+  --accent-pink: #FFEBEB;
+  --navy-btn: #042644;
+  --font-main: 'Hanken Grotesk', sans-serif;
+  --font-heading: 'Jockey One', sans-serif; /* Using Jockey One for headings */
 }
 
-body{
-    margin: 0;
-    background-color: var(--background);
-    font-family: var(--font-subheader);
-    color: var(--text);
-}
-
-
-
-
-.navbar {
-  background-color: var(--pink); 
-  height: 81px;             
-  width: 100%;
-  
-  display: flex;
-  justify-content: space-around; 
-  align-items: center;           
-  
-  padding: 0 5%;             /* Adds breathing room on the left and right sides */
+* {
+  margin: 0;
+  padding: 0;
   box-sizing: border-box;
 }
 
-/* 4. Styling the Logo Area */
-.logo {
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-cream);
+  color: var(--text-navy);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+.navbar {
+    position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+  background: var(--bg-pink);
+}
+
+.profile h1 {
   display: flex;
   align-items: center;
   gap: 15px;
+  position: absolute;
+  left: 260px;
+  top: 80px;
+  font-weight: 400;
+  font-size: 50px;
 }
 
-.logo img {
-  width: 60px;               /* Adjust based on your profile image size */
-  height: 60px;
-  border-radius: 50%;        /* Makes your profile picture a circle */
+.profile img {
+    position: absolute;
+    left: 90px;
+    top: 25px;
+  width: 161px;
+  height: 154px;
+  border-radius: 50%;
   border: 2px solid white;
 }
 
-.logo h1 {
-  font-size: 1.5rem;
-  color: #0F172A;            /* Dark navy/slate color from your design */
-  font-weight: 800;
+
+h1, h2, h3, h4 {
+    font-weight: 400;
+  font-family: var(--font-heading);
+  text-transform: capitalize;
+}
+/* link color nad underline */
+a {
+  text-decoration: none;
+  color: inherit;
 }
 
+ul {
+  list-style: none;
+  
+}
+
+.allnav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-container {
+  background-color:var(--accent-pink);
+  padding: 10px 30px;
+  border-radius: 50px;
+}
 
 .nav-links {
-  background-color: rgba(255, 255, 255, 0.4); /* Semi-transparent white */
-  padding: 8px 25px;
-  border-radius: 50px;
   display: flex;
-  gap: 20px;
-  list-style: none;
+  gap: 25px;
+}
+
+.nav-links a {
+  font-weight: 400;
+  font-family: "Freeman", sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 16px;
+}
+
+.nav-links img {
+  width: 18px;
 }
 
 .contact-btn {
-  background-color: #0B2447; /* Dark navy */
-  color: white;
-  padding: 10px 25px;
+  background-color: var(--navy-btn);
+  color: var(--bg-pink);
+  padding: 5px 20px;
   border-radius: 50px;
-  text-decoration: none;
-  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-items: center;
+  gap: 5px;
+  font-family: "Freeman",sans-serif;
+  font-size: 16px;
+  font-weight: 400px;
+
 }
 
-.logo img {
-  transform: translateY(20px); /* Pushes the circle down past the pink edge */
+.contact-btn img{
+    width: 18px;
+}
+
+/* 4. Hero Section */
+.hero {
+  position: relative;
+  background-color: var(--bg-cream);
+  padding-bottom: 100px;
+}
+
+.hero-content {
+  display: flex;
+  align-items:center;
+  justify-content: space-between;
+  padding: 50px 8%;
+  min-height: 80vh;
+}
+
+.hero-text {
+    position: absolute;
+    left: 127px;
+    top: 184px;
+  flex: 1;
+  background-color: #FFDDD6;
+  padding: 80px;
+  border-radius:43% 66% 52% 32% / 38% 30% 70% 62%;
+   /* Organic Blob Shape */
+  max-width: 613px; 
+}
+
+.hero-text h2 {
+    font-family: "Freeman",sans-serif;
+  font-size: 32px;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-weight: 400;
+  font-size: 22px;
+  color: var(--text-navy);
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 10px 25px;
+  border: 4px solid;
+  border-color: #FB8E8E;
+  border-radius: 30px;
+  color: var(--text-navy);
+  font-family: "Freeman",sans-serif;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: var(--text-navy);
+  color: var(--bg-pink);
+}
+
+
+/* Illustrations */
+.hero-image {
+  flex: 1;
+  position: relative; 
+  height: 650px;      
+}
+
+.hero-image img {
+  position: absolute;
+  
+  left: 700px;
+  top: -70px;
+  
+  width: 701px; 
+  height: auto;
+}
+
+
+/* Floating Social Icons on left */
+/* Use a more specific selector */
+.social-icons.sidebar {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%); /* Centered vertically */
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* This handles the spacing perfectly without <br> tags */
+  z-index: 10;
+}
+
+.social-icons.sidebar a {
+  background-color: var(--bg-yellow);
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  text-decoration: none; /* Removes any unwanted lines */
+}
+
+/* Ensure images don't stretch */
+.social-icons.sidebar img {
+  width: 25px;
+  height: auto;
+  display: block;
+}
+
+/* 6. About Section Cards */
+.about-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 50px;
+  flex-wrap: wrap;
+}
+
+.about-cards .card {
+  background-color: var(--bg-pink);
+  padding: 20px 40px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-width: 300px;
+  text-align: left;
+}
+
+.card-icon img {
+  width: 50px;
+}
+
+/* 7. Portfolio Section */
+.portfolio {
+  padding: 100px 5%;
+  text-align: center;
+  background-color: var(--bg-cream);
+}
+
+.projects {
+  display: inline-flex;
+  flex-direction: column;
+  margin: 20px;
+  width: 45%;
+  min-width: 300px;
+}
+
+/* This is the pink container with patterns shown in design */
+.portfolio-header + .projects-wrapper {
+    background-color: #ffecec;
+    padding: 50px;
+    border-radius: 30px;
+    background-image: url('images/cat-pattern.png'); /* Replace with your actual pattern image */
+    background-size: 200px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.project-card {
+  border-radius: 20px;
+  overflow: hidden;
+  margin-bottom: 15px;
+  transition: transform 0.3s;
+}
+
+.project-card img {
+  width: 100%;
+  display: block;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+}
+
+/* 8. Contact Section */
+.contact {
+  background-color: var(--bg-yellow);
+  padding: 100px 5%;
+  text-align: center;
+  background-image: url('images/chain-pattern.png'); /* Pattern background */
+}
+
+.contact-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 50px;
+  flex-wrap: wrap;
+}
+
+.contact-card {
+  background: #fff0f0;
+  padding: 25px;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 280px;
+}
+
+.contact-card .icon img {
+  width: 40px;
+}
+
+.contact-card h4 {
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+/* 9. Footer */
+footer {
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-text {
+    margin-bottom: 50px;
+  }
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .projects {
+    width: 90%;
+  }
 }
