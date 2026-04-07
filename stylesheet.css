@@ -161,23 +161,27 @@ ul {
 }
 
 .btn {
-  display: inline-block;
+  display: inline-block !important; 
   margin-top: 25px;
   padding: 10px 25px;
-  border: 4px solid;
-  border-color: #FB8E8E;
+  border: 4px solid #FB8E8E !important; 
   border-radius: 30px;
-  color: var(--text-navy);
-  font-family: "Freeman",sans-serif;
+  color: var(--navy-btn) !important; 
+  font-family: "Freeman", sans-serif;
   font-weight: bold;
-  transition: 0.3s;
+  text-decoration: none !important;
+  transition: all 0.5s ease !important;
+  background-color: transparent !important;
+  position: relative;
+  z-index: 10; 
 }
 
 .btn:hover {
-  background: var(--text-navy);
-  color: var(--bg-pink);
+  background-color: var(--navy-btn) !important; 
+  color: #FB8E8E !important; 
+  border-color:var(--navy-btn) !important;
+  cursor: pointer !important;
 }
-
 
 /* Illustrations */
 .hero-image {
@@ -199,32 +203,39 @@ ul {
 
 /* Floating Social Icons on left */
 /* Use a more specific selector */
-.social-icons.sidebar {
-  position: absolute;
-  left: 20px;
-  top: 50%;
-  transform: translateY(-50%); /* Centered vertically */
+.side-socials {
+  position: fixed;    /* Keeps it in place even when you scroll */
+  left: 20px;         /* Distance from the left edge */
+  top: 50%;           /* Moves it to the middle vertically */
+  transform: translateY(-50%); /* Perfectly centers it */
   display: flex;
   flex-direction: column;
-  gap: 15px; /* This handles the spacing perfectly without <br> tags */
-  z-index: 10;
+  gap: 15px;          /* Space between the icons */
+  z-index: 100;       /* Makes sure it stays on top of the pink background */
 }
 
-.social-icons.sidebar a {
-  background-color: var(--bg-yellow);
-  width: 45px;
-  height: 45px;
+.side-socials a {
+  background-color: var(--bg-yellow); 
+  width: 50px;
+  height: 50px;
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 12px;
-  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-  text-decoration: none; /* Removes any unwanted lines */
+  border-radius: 50%;        
+  box-shadow: 0 4px 8px rgba(165, 176, 85, 0.1);
+  transition: transform 0.5s ease;
+  text-decoration: none;
 }
 
-/* Ensure images don't stretch */
-.social-icons.sidebar img {
-  width: 25px;
+/* Hover effect to make it feel interactive */
+.side-socials a:hover {
+  transform: scale(1.1);
+  background-color: rgb(235, 235, 112); 
+}
+
+/* Size of the icons inside the circles */
+.side-socials img {
+  width: 35px;
   height: auto;
   display: block;
 }
