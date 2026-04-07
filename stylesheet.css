@@ -227,20 +227,21 @@ ul {
   text-decoration: none;
 }
 
-/* Hover effect to make it feel interactive */
 .side-socials a:hover {
   transform: scale(1.1);
   background-color: rgb(235, 235, 112); 
 }
 
-/* Size of the icons inside the circles */
 .side-socials img {
   width: 35px;
   height: auto;
   display: block;
 }
 
-/* 6. About Section Cards */
+/* About me  */
+
+
+/*. About Section Cards */
 .about-cards {
   display: flex;
   justify-content: center;
